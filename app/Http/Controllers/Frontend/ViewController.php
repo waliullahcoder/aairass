@@ -45,7 +45,7 @@ class ViewController extends Controller
         $get_sub_category_others_only = $this->frontEndService->getSubCategoryOthersOnly();
         //ব্র্যান্ডসমূহ
         $get_sub_category_brand_only = $this->frontEndService->getSubCategoryBrandOnly();
- 
+        
 
         $homeSections = HomeSection::orderBy('serial', 'asc')->get();
         return view('frontend.home', compact(
@@ -159,6 +159,15 @@ class ViewController extends Controller
                     ->take(8)
                     ->get();
         return view('frontend.categories.single_sub_category_page', compact('menus','subcategories','single_sub_category','authors','publications','bookcat_count','relatedProducts'));
+    }
+    public function categories()
+    {
+        return view('frontend.pages.categories');
+    }
+    public function products($catid)
+    {
+        $subcategories = $this->frontEndService->getProductData($catid);
+        return view('frontend.pages.products',compact('subcategories'));
     }
 
     //Category Page Left Filter

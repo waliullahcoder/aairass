@@ -116,6 +116,9 @@ Route::get('/products/search', [ViewController::class, 'search'])->name('product
 Route::get('/category/{id}/{slug}/{menu}', [ViewController::class, 'categoryPage'])->name('category.index');
 Route::get('/signle/sub/category/{id}', [ViewController::class, 'singleCategoryPage'])->name('category.singleCategoryPage');
 
+Route::get('/categories', [ViewController::class, 'categories'])->name('categories.product');
+Route::get('/products/{catid}', [ViewController::class, 'products'])->name('products');
+
 //Products
 Route::get('/product/details/{id}', [ViewController::class, 'productDetails'])->name('product.details');
 

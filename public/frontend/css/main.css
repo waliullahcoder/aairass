@@ -380,9 +380,7 @@
   min-width: 150px;
   text-align: center;
   padding: 15px;
-  background-color: var(--primary-bg-color);
-  /* background-color: rgb(255 207 129);*/
-  border-radius: var(--radius-md);
+  background-color: #e1f785;
   background-image: url('../images/stat-bg.svg');
   background-repeat: no-repeat;
   background-size: cover;
@@ -474,7 +472,7 @@ section.about-section{
 
 /* service section css start */
 .service-card {
-  background: #fff;
+  background: #ffdada;
   border-radius: var(--radius-sm);
   padding: 25px 20px;
   display: flex;
@@ -511,7 +509,7 @@ section.about-section{
 .services-section {
   position: relative;
   overflow: hidden;
-  background: rgba(255, 207, 37, 0.51);
+  background: #ffa6a5;
 }
 .home-service-details-text{
   font-size: 15px;
@@ -1062,8 +1060,9 @@ span.swiper-pagination-bullet.swiper-pagination-bullet-active{
   padding: 40px 0;
 }
 .footer-section .footer-area {
-  background: #fff6db;
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: #000000;
+  border: 1px solid #000000;
+  color:white;
   backdrop-filter: blur(15px);
   -webkit-backdrop-filter: blur(15px);
   border-radius: 16px;
@@ -1073,6 +1072,7 @@ span.swiper-pagination-bullet.swiper-pagination-bullet-active{
   color: var(--dark-color);
   text-decoration: none;
   transition: all 0.3s ease;
+  color:white;
 }
 .footer-section a:hover {
   color: var(--primary-color);

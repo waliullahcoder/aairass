@@ -109,9 +109,9 @@
   array (
     'paths' => 
     array (
-      0 => 'D:\\laragon\\www\\aairass\\resources\\views',
+      0 => 'D:\\laragon\\www\\airas\\resources\\views',
     ),
-    'compiled' => 'D:\\laragon\\www\\aairass\\storage\\framework\\views',
+    'compiled' => 'D:\\laragon\\www\\airas\\storage\\framework\\views',
   ),
   'app' => 
   array (
@@ -303,8 +303,8 @@
       'file' => 
       array (
         'driver' => 'file',
-        'path' => 'D:\\laragon\\www\\aairass\\storage\\framework/cache/data',
-        'lock_path' => 'D:\\laragon\\www\\aairass\\storage\\framework/cache/data',
+        'path' => 'D:\\laragon\\www\\airas\\storage\\framework/cache/data',
+        'lock_path' => 'D:\\laragon\\www\\airas\\storage\\framework/cache/data',
       ),
       'memcached' => 
       array (
@@ -580,10 +580,10 @@
     'convert_entities' => true,
     'options' => 
     array (
-      'font_dir' => 'D:\\laragon\\www\\aairass\\storage\\fonts',
-      'font_cache' => 'D:\\laragon\\www\\aairass\\storage\\fonts',
+      'font_dir' => 'D:\\laragon\\www\\airas\\storage\\fonts',
+      'font_cache' => 'D:\\laragon\\www\\airas\\storage\\fonts',
       'temp_dir' => 'C:\\Users\\waliu\\AppData\\Local\\Temp',
-      'chroot' => 'D:\\laragon\\www\\aairass',
+      'chroot' => 'D:\\laragon\\www\\airas',
       'allowed_protocols' => 
       array (
         'data://' => 
@@ -636,7 +636,7 @@
       'local' => 
       array (
         'driver' => 'local',
-        'root' => 'D:\\laragon\\www\\aairass\\storage\\app/private',
+        'root' => 'D:\\laragon\\www\\airas\\storage\\app/private',
         'serve' => true,
         'throw' => false,
         'report' => false,
@@ -644,7 +644,7 @@
       'public' => 
       array (
         'driver' => 'local',
-        'root' => 'D:\\laragon\\www\\aairass\\storage\\app/public',
+        'root' => 'D:\\laragon\\www\\airas\\storage\\app/public',
         'url' => 'http://aairass.test//storage',
         'visibility' => 'public',
         'throw' => false,
@@ -666,7 +666,7 @@
     ),
     'links' => 
     array (
-      'D:\\laragon\\www\\aairass\\public\\storage' => 'D:\\laragon\\www\\aairass\\storage\\app/public',
+      'D:\\laragon\\www\\airas\\public\\storage' => 'D:\\laragon\\www\\airas\\storage\\app/public',
     ),
   ),
   'laravolt' => 
@@ -692,8 +692,8 @@
       'rtl' => false,
       'fonts' => 
       array (
-        0 => 'D:\\laragon\\www\\aairass\\config\\laravolt/../fonts/OpenSans-Bold.ttf',
-        1 => 'D:\\laragon\\www\\aairass\\config\\laravolt/../fonts/rockwell.ttf',
+        0 => 'D:\\laragon\\www\\airas\\config\\laravolt/../fonts/OpenSans-Bold.ttf',
+        1 => 'D:\\laragon\\www\\airas\\config\\laravolt/../fonts/rockwell.ttf',
       ),
       'foregrounds' => 
       array (
@@ -829,14 +829,14 @@
       'single' => 
       array (
         'driver' => 'single',
-        'path' => 'D:\\laragon\\www\\aairass\\storage\\logs/laravel.log',
+        'path' => 'D:\\laragon\\www\\airas\\storage\\logs/laravel.log',
         'level' => 'debug',
         'replace_placeholders' => true,
       ),
       'daily' => 
       array (
         'driver' => 'daily',
-        'path' => 'D:\\laragon\\www\\aairass\\storage\\logs/laravel.log',
+        'path' => 'D:\\laragon\\www\\airas\\storage\\logs/laravel.log',
         'level' => 'debug',
         'days' => 14,
         'replace_placeholders' => true,
@@ -901,7 +901,7 @@
       ),
       'emergency' => 
       array (
-        'path' => 'D:\\laragon\\www\\aairass\\storage\\logs/laravel.log',
+        'path' => 'D:\\laragon\\www\\airas\\storage\\logs/laravel.log',
       ),
     ),
   ),
@@ -979,7 +979,7 @@
       'theme' => 'default',
       'paths' => 
       array (
-        0 => 'D:\\laragon\\www\\aairass\\resources\\views/vendor/mail',
+        0 => 'D:\\laragon\\www\\airas\\resources\\views/vendor/mail',
       ),
     ),
   ),
@@ -1138,7 +1138,7 @@
     'lifetime' => 2880,
     'expire_on_close' => false,
     'encrypt' => false,
-    'files' => 'D:\\laragon\\www\\aairass\\storage\\framework/sessions',
+    'files' => 'D:\\laragon\\www\\airas\\storage\\framework/sessions',
     'connection' => NULL,
     'table' => 'sessions',
     'store' => NULL,
@@ -1158,7 +1158,7 @@
   'livewire' => 
   array (
     'class_namespace' => 'App\\Livewire',
-    'view_path' => 'D:\\laragon\\www\\aairass\\resources\\views/livewire',
+    'view_path' => 'D:\\laragon\\www\\airas\\resources\\views/livewire',
     'layout' => 'components.layouts.app',
     'lazy_placeholder' => NULL,
     'temporary_file_upload' => 

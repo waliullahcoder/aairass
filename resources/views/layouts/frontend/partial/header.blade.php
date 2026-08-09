@@ -1,6 +1,6 @@
 <header class="header-area" id="siteHeader">
 		<div class="header-elements container">
-			<a href="https://shopbasebd.com">
+			<a href="{{route('home')}}">
 				<img src="{{ asset(file_exists($settings->logo) ? $settings->logo : 'frontend/images/logo.webp') }}" alt="Login Image" class="" height="90">
 			</a>
 			<button class="hamburger" id="hamburgerBtn">
@@ -10,9 +10,9 @@
 			</button>
 
 			<nav class="nav-links" id="navMenu">
-				<a href="https://shopbasebd.com">হোম</a>
+				<a href="{{route('home')}}">হোম</a>
 				<a href="https://shopbasebd.com/store/about-us">আমাদের সম্পর্কে</a>
-				<a href="https://shopbasebd.com/store/product-category">প্রোডাক্টস</a>
+				<a href="{{route('categories.product')}}">প্রোডাক্টস</a>
 				<a href="https://shopbasebd.com/store/services">সার্ভিস সমুহ</a>
 				<a href="https://shopbasebd.com/store/contact">যোগাযোগ</a>
 

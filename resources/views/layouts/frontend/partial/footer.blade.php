@@ -14,18 +14,18 @@
 								<div class="row">
 									<div class="col-lg-4 col-md-6 mb-3">
 										<a href="https://shopbasebd.com">
-											<img src="images/shopbasebd-orange-logo-png.png" alt="Login Image" class="mb-2" height="50">
+											<img src="{{asset('frontend/images/logo.webp')}}" alt="Login Image" class="mb-2" height="50">
 										</a>
 										<p class=" mb-2">
 											Largest Drop-shipping Platform in Bangladesh
 										</p>
 										<p class=" mb-1"><strong>Call:</strong> 09647300100</p>
 										<p class=" mb-1">
-											<strong>Email:</strong> support@shopbasebd.com
+											<strong>Email:</strong> support@aairass.com
 										</p>
 										<p class=" mb-0">
-											<strong>Address:</strong> H-717, Road-1, Chaduddan<br>
-											Mohammadpur, Dhaka-1207
+											<strong>Address:</strong> Aftabnagar<br>
+											Badda, Dhaka-1229.
 										</p>
 									</div>
 
@@ -54,7 +54,7 @@
 									<div class="col-lg-12">
 										<div class="text-center mt-3">
 											<p class=" mb-0">
-												Copyright © All rights reserved by ShopBase BD 2025
+												Copyright © All rights reserved by Airas 2026
 											</p>
 										</div>
 									</div>	

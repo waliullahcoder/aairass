@@ -27,6 +27,54 @@
 <body>
     @include('layouts.frontend.partial.header')
     @yield('content')
+    <!-- Back to Top Button -->
+<button id="backToTop" title="Go to top">
+    ↑
+</button>
+
+<style>
+    #backToTop {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        width: 45px;
+        height: 45px;
+        border: none;
+        border-radius: 50%;
+        background: #000;
+        color: #fff;
+        font-size: 24px;
+        cursor: pointer;
+        display: none;
+        z-index: 9999;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        transition: 0.3s;
+    }
+
+    #backToTop:hover {
+        background: #333;
+        transform: translateY(-3px);
+    }
+</style>
+
+<script>
+    const backToTop = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', function () {
+        if (window.scrollY > 300) {
+            backToTop.style.display = 'block';
+        } else {
+            backToTop.style.display = 'none';
+        }
+    });
+
+    backToTop.addEventListener('click', function () {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+</script>
     <script type="text/javascript" src="{{ asset('frontend/js/sweetalert2@11.js') }}"></script>
     @include('layouts.frontend.partial.alert')
     @include('layouts.frontend.partial.footer')
