@@ -628,18 +628,17 @@ section.about-section{
 .product-section .product-card {
   background: var(--light-color);
   border-radius: var(--radius-md);
-  padding: 10px;
-  padding-top: 20px;
+  padding: 5px;
+  padding-top: 12px;
   transition: all 0.3s ease;
   height: 100%;
-  //display: flex;
+  display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
 }
 .product-section .product-card img {
   max-width: 100px;
-  height: 60px;
   margin-bottom: 10px;
 }
 .product-section .product-card h6 {
@@ -647,7 +646,7 @@ section.about-section{
   font-size: 13px;
 }
 .product-section{
-  background: rgba(255, 207, 37, 0.51);
+  background: #ffe5cf;
   position: relative;
   z-index: 1;
 }
